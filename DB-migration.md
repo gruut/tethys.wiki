@@ -15,7 +15,7 @@ development:
   database: gruut_development
   username: <MySQL username>
   password: <MySQL password>
-  socket: /tmp/mysql.sock
+  socket: <mysql socket file>(Example: /tmp/mysql.sock)
 ```
 
 - After that, run the command `rake db:create` in order to create the database.
