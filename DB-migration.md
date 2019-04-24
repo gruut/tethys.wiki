@@ -3,6 +3,8 @@
 
 - Install [ruby](https://www.ruby-lang.org/en/documentation/installation/). It doesn't matter what the version is, but I recommend to install the latest version.
 - Install [bundler](https://bundler.io/)
+
+## Guide
 - In `scripts/db` directory, executes the command (`bundle install`)
 - create a file named `config.yml` in `db/db` directory
   + check the below configuration example.
