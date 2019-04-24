@@ -13,11 +13,11 @@ default: &default
 development:
   <<: *default
   database: gruut_development
-  username: root
-  password: "mypass12"
+  username: <MySQL username>
+  password: <MySQL password>
   socket: /tmp/mysql.sock
 ```
 
 - After that, run the command `rake db:create` in order to create the database.
-  + you make sure that `mysqld` is running before executing the command.
+  + make sure that `mysqld` is running before executing the command.
 - move the directory from `db/db` to `db/db/migrate` and run the command `rake db:migrate`
